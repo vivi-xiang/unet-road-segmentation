@@ -95,7 +95,7 @@ pixel accuracy and F1 score.
 Requires **Python 3.8+**.
 
 ```bash
-git clone https://github.com/xw891801-512/unet-road-segmentation.git
+git clone https://github.com/vivi-xiang/unet-road-segmentation.git
 cd unet-road-segmentation
 pip install -r requirements.txt
 ```
