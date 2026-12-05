@@ -1,0 +1,14 @@
+# Tested with Python 3.8
+numpy
+opencv-python
+tqdm
+scikit-image
+scikit-learn
+scipy
+Pillow
+matplotlib
+torch>=1.10
+torchvision
+rasterio
+fiona
+shapely

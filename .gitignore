@@ -1,0 +1,34 @@
+# --- Data / weights / results (not distributed) ---
+input/*
+!input/.gitkeep
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+ref_imgs/
+*.pt
+*.tif
+*.tiff
+*.shp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- Notebooks / editors ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+
+# --- OS / misc ---
+.DS_Store
+Thumbs.db
+desktop.ini
